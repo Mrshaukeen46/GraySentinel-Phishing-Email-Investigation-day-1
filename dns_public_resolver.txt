@@ -1,0 +1,84 @@
+
+; <<>> DiG 9.20.31-1-Debian <<>> @1.1.1.1 blog1seguimentmydomaine2bra.me A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 32202
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;blog1seguimentmydomaine2bra.me.	IN	A
+
+;; AUTHORITY SECTION:
+me.			3600	IN	SOA	a0.nic.me. hostmaster.donuts.email. 1797951871 7200 900 1209600 3600
+
+;; Query time: 7 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 20:37:52 IST 2026
+;; MSG SIZE  rcvd: 125
+
+
+; <<>> DiG 9.20.31-1-Debian <<>> @1.1.1.1 blog1seguimentmydomaine2bra.me NS
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 39226
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;blog1seguimentmydomaine2bra.me.	IN	NS
+
+;; AUTHORITY SECTION:
+me.			3600	IN	SOA	a0.nic.me. hostmaster.donuts.email. 1797951871 7200 900 1209600 3600
+
+;; Query time: 7 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 20:37:52 IST 2026
+;; MSG SIZE  rcvd: 125
+
+
+; <<>> DiG 9.20.31-1-Debian <<>> @1.1.1.1 blog1seguimentmydomaine2bra.me MX
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 64275
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;blog1seguimentmydomaine2bra.me.	IN	MX
+
+;; AUTHORITY SECTION:
+me.			3600	IN	SOA	a0.nic.me. hostmaster.donuts.email. 1797951871 7200 900 1209600 3600
+
+;; Query time: 7 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 20:37:52 IST 2026
+;; MSG SIZE  rcvd: 125
+
+
+; <<>> DiG 9.20.31-1-Debian <<>> @1.1.1.1 blog1seguimentmydomaine2bra.me TXT
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 30554
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;blog1seguimentmydomaine2bra.me.	IN	TXT
+
+;; AUTHORITY SECTION:
+me.			3564	IN	SOA	a0.nic.me. hostmaster.donuts.email. 1797951871 7200 900 1209600 3600
+
+;; Query time: 3 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 20:37:52 IST 2026
+;; MSG SIZE  rcvd: 125
+

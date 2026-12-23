@@ -1,0 +1,88 @@
+===== A RECORD =====
+
+; <<>> DiG 9.20.31-1-Debian <<>> blog1seguimentmydomaine2bra.me A
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 40480
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: b9821ea0235222bc010000006b2a8f99c05eac072767f529 (good)
+;; QUESTION SECTION:
+;blog1seguimentmydomaine2bra.me.	IN	A
+
+;; AUTHORITY SECTION:
+me.			3456	IN	SOA	a0.nic.me. hostmaster.donuts.email. 1797950833 7200 900 1209600 3600
+
+;; Query time: 3 msec
+;; SERVER: 192.168.1.1#53(192.168.1.1) (UDP)
+;; WHEN: Tue Dec 22 20:26:26 IST 2026
+;; MSG SIZE  rcvd: 155
+
+===== NS RECORD =====
+
+; <<>> DiG 9.20.31-1-Debian <<>> blog1seguimentmydomaine2bra.me NS
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 51122
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 4003d1d7bc34aa13010000006b2a8f9a3f7aa0d3d1b38d32 (good)
+;; QUESTION SECTION:
+;blog1seguimentmydomaine2bra.me.	IN	NS
+
+;; AUTHORITY SECTION:
+me.			3455	IN	SOA	a0.nic.me. hostmaster.donuts.email. 1797950833 7200 900 1209600 3600
+
+;; Query time: 3 msec
+;; SERVER: 192.168.1.1#53(192.168.1.1) (UDP)
+;; WHEN: Tue Dec 22 20:26:26 IST 2026
+;; MSG SIZE  rcvd: 155
+
+===== MX RECORD =====
+
+; <<>> DiG 9.20.31-1-Debian <<>> blog1seguimentmydomaine2bra.me MX
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 58988
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 7552b19c071d0df5010000006b2a8f9ac9336ee2f8599fb9 (good)
+;; QUESTION SECTION:
+;blog1seguimentmydomaine2bra.me.	IN	MX
+
+;; AUTHORITY SECTION:
+me.			3455	IN	SOA	a0.nic.me. hostmaster.donuts.email. 1797950833 7200 900 1209600 3600
+
+;; Query time: 0 msec
+;; SERVER: 192.168.1.1#53(192.168.1.1) (UDP)
+;; WHEN: Tue Dec 22 20:26:26 IST 2026
+;; MSG SIZE  rcvd: 155
+
+===== TXT RECORD =====
+
+; <<>> DiG 9.20.31-1-Debian <<>> blog1seguimentmydomaine2bra.me TXT
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 15648
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 6b255a2cb6460eef010000006b2a8f9a9137cd282d27fb0b (good)
+;; QUESTION SECTION:
+;blog1seguimentmydomaine2bra.me.	IN	TXT
+
+;; AUTHORITY SECTION:
+me.			3455	IN	SOA	a0.nic.me. hostmaster.donuts.email. 1797950833 7200 900 1209600 3600
+
+;; Query time: 3 msec
+;; SERVER: 192.168.1.1#53(192.168.1.1) (UDP)
+;; WHEN: Tue Dec 22 20:26:26 IST 2026
+;; MSG SIZE  rcvd: 155
+
